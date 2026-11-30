@@ -1,15 +1,15 @@
 {
   "procesos": {
     "gmail": {
-      "ultima_ejecucion": "2026-11-20",
-      "log": "2026-11-20.log"
+      "ultima_ejecucion": "2026-11-27",
+      "log": "2026-11-27.log"
     },
     "ventas": {
-      "ultima_ejecucion": "2026-11-23",
-      "log": "auto_2026-11-23.log"
+      "ultima_ejecucion": "2026-11-30",
+      "log": "auto_2026-11-30.log"
     },
     "cuadre": {
-      "ultima_ejecucion": "2026-11-20T18:45:57"
+      "ultima_ejecucion": "2026-11-27T20:13:34"
     }
   }
 }

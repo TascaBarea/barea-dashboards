@@ -1,25 +1,25 @@
 {
-  "fecha_ejecucion": "2026-11-20T18:45:57",
-  "archivo": "Cuadre_020126-191126.xlsx",
+  "fecha_ejecucion": "2026-11-27T20:13:34",
+  "archivo": "Cuadre_020126-261126.xlsx",
   "hojas": {
     "Tasca": {
-      "total": 2387,
-      "ok": 2190,
-      "revisar": 197,
-      "pct_ok": 91.7
+      "total": 2436,
+      "ok": 2226,
+      "revisar": 210,
+      "pct_ok": 91.4
     },
     "Comestibles": {
-      "total": 1092,
-      "ok": 1010,
-      "revisar": 82,
-      "pct_ok": 92.5
+      "total": 1114,
+      "ok": 1027,
+      "revisar": 87,
+      "pct_ok": 92.2
     }
   },
   "total": {
-    "total": 3479,
-    "ok": 3200,
-    "revisar": 279,
-    "pct_ok": 92.0
+    "total": 3550,
+    "ok": 3253,
+    "revisar": 297,
+    "pct_ok": 91.6
   },
   "revisar_detalle": [
     {
@@ -132,7 +132,7 @@
       "fecha": "",
       "concepto": "COMPRA TARJ 5540XXXXXXXX1015 TASCA BAREA-MADRID",
       "importe": -1.0,
-      "detalle": "Importe 1.0 no encontrado"
+      "detalle": "Importe coincide con #4T26-184 (ECOMS SUPERMARKET SL), nombre no compatible"
     },
     {
       "hoja": "Tasca",
@@ -349,7 +349,7 @@
       "fecha": "",
       "concepto": "COMPRA TARJ 5540XXXXXXXX8017 DIA 13908-MADRID",
       "importe": -2.49,
-      "detalle": "Posible duplicado con #4T26-128"
+      "detalle": "Posible duplicado con #4T26-129"
     },
     {
       "hoja": "Comestibles",
@@ -374,18 +374,18 @@
     }
   ],
   "estado_pago": {
-    "PAGADO": 813,
-    "VENCIDA": 45,
+    "PAGADO": 829,
+    "VENCIDA": 47,
     "PARCIAL": 18,
-    "TARJETA": 239,
+    "TARJETA": 242,
     "EFECTIVO": 65,
     "SIN_TOTAL": 29,
     "NO_VERIFICABLE": 106,
-    "PENDIENTE": 15
+    "PENDIENTE": 13
   },
   "pagadas_nuevas": {
-    "Facturas 2026.xlsx": 10,
-    "Gestion Barea 4T26.xlsx": 9
+    "Facturas 2026.xlsx": 18,
+    "Gestion Barea 4T26.xlsx": 25
   },
   "avisos_retencion": [
     "RETENCION sin marca: 1024 DEBORA GARCIA TOLEDANO (43,50 €): el MAESTRO dice retención del 1.0 % y la factura no lleva marca RET",
@@ -423,16 +423,7 @@
     "RETENCION sin marca: 4201 ORTEGA ALONSO BENJAMIN (510,00 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET",
     "RETENCION sin marca: 4202 FERNANDEZ MORENO JAIME (510,00 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET"
   ],
-  "anticipos": [
-    {
-      "email_id": "1a1cf52781e350aa",
-      "mov": "C 1077",
-      "fecha": "2026-11-15",
-      "importe": 381.1,
-      "proveedor": "ACEITES GARCIA DE LA CRUZ SL",
-      "documento": "PROFORMA VN 26.000.910"
-    }
-  ],
+  "anticipos": [],
   "anticipos_sin_factura": [
     {
       "email_id": "19dbf2a69b3901ec",
@@ -443,7 +434,7 @@
       "importe": 523.5,
       "fecha_pago": "27/04/2026",
       "mov": "C 428",
-      "dias": 207
+      "dias": 214
     }
   ]
 }
