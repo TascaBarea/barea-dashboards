@@ -1,25 +1,25 @@
 {
-  "fecha_ejecucion": "2026-11-27T20:13:34",
-  "archivo": "Cuadre_020126-261126.xlsx",
+  "fecha_ejecucion": "2026-12-05T00:39:45",
+  "archivo": "Cuadre_020126-041226.xlsx",
   "hojas": {
     "Tasca": {
-      "total": 2436,
-      "ok": 2226,
-      "revisar": 210,
-      "pct_ok": 91.4
+      "total": 2504,
+      "ok": 2307,
+      "revisar": 197,
+      "pct_ok": 92.1
     },
     "Comestibles": {
-      "total": 1114,
-      "ok": 1027,
-      "revisar": 87,
-      "pct_ok": 92.2
+      "total": 1140,
+      "ok": 1061,
+      "revisar": 79,
+      "pct_ok": 93.1
     }
   },
   "total": {
-    "total": 3550,
-    "ok": 3253,
-    "revisar": 297,
-    "pct_ok": 91.6
+    "total": 3644,
+    "ok": 3368,
+    "revisar": 276,
+    "pct_ok": 92.4
   },
   "revisar_detalle": [
     {
@@ -27,7 +27,7 @@
       "fecha": "",
       "concepto": "COMPRA TARJ 5540XXXXXXXX1015 AQUARIUS AUYANTEPUY  0-MADRID",
       "importe": -12.1,
-      "detalle": "Importe coincide con #ARR-482 (ECOMS SUPERMARKET SL), nombre no compatible"
+      "detalle": "Importe coincide con #482 (nan · ECOMS SUPERMARKET SL), nombre no compatible"
     },
     {
       "hoja": "Tasca",
@@ -90,7 +90,7 @@
       "fecha": "",
       "concepto": "COMPRA TARJ 5540XXXXXXXX1019 LICORES ANGULO-MADRID",
       "importe": -6.95,
-      "detalle": "Importe coincide con #604 (ECOMS SUPERMARKET SL), #ARR-478 (ECOMS SUPERMARKET SL), nombre no compati"
+      "detalle": "Importe coincide con #604 (ECOMS SUPERMARKET SL), #478 (nan · ECOMS SUPERMARKET SL), nombre no compa"
     },
     {
       "hoja": "Tasca",
@@ -132,7 +132,7 @@
       "fecha": "",
       "concepto": "COMPRA TARJ 5540XXXXXXXX1015 TASCA BAREA-MADRID",
       "importe": -1.0,
-      "detalle": "Importe coincide con #4T26-184 (ECOMS SUPERMARKET SL), nombre no compatible"
+      "detalle": "Importe coincide con #4T26-188 (ECOMS SUPERMARKET SL), nombre no compatible"
     },
     {
       "hoja": "Tasca",
@@ -174,7 +174,7 @@
       "fecha": "",
       "concepto": "COMPRA TARJ 5540XXXXXXXX1015 VICTORINO MARTIN S.A-MADRID",
       "importe": -5.7,
-      "detalle": "Importe coincide con #3T26-015 (ECOMS SUPERMARKET SL), nombre no compatible"
+      "detalle": "Importe coincide con #3198 (0919 GRUPO DIA TJ 2 · ECOMS SUPERMARKET SL), nombre no compatible"
     },
     {
       "hoja": "Tasca",
@@ -244,7 +244,7 @@
       "fecha": "",
       "concepto": "BENEFICIARIO PESCADOS DON FELIX",
       "importe": -61.08,
-      "detalle": "Pago agrupado: #1045, #3201 (REF en concepto de pago)"
+      "detalle": "Pago agrupado: #1045, #3201 (0918 PESCADOS DON FELIX SL TF · REF en concepto de pago)"
     },
     {
       "hoja": "Comestibles",
@@ -252,13 +252,6 @@
       "concepto": "BENEFICIARIO BODEGAS BORBOTON",
       "importe": -432.42,
       "detalle": "REF 20566/26 coincide con #1033 BORBOTON FINCA Y BODEGA SLU, importe distinto (432.42 vs 433.42)"
-    },
-    {
-      "hoja": "Comestibles",
-      "fecha": "",
-      "concepto": "BENEFICIARIO DE LA TRANSFERENCIA :      GARDA IMPORT SLU",
-      "importe": -217.15,
-      "detalle": "REF 2601F5211 coincide con #1049 GARDA IMPORT SLU, importe distinto (217.15 vs 650.55)"
     },
     {
       "hoja": "Comestibles",
@@ -349,7 +342,7 @@
       "fecha": "",
       "concepto": "COMPRA TARJ 5540XXXXXXXX8017 DIA 13908-MADRID",
       "importe": -2.49,
-      "detalle": "Posible duplicado con #4T26-129"
+      "detalle": "Sin facturas en ventana de fecha para 23/03/2026"
     },
     {
       "hoja": "Comestibles",
@@ -371,21 +364,29 @@
       "concepto": "COMPRA TARJ 5540XXXXXXXX8017 TRUCCO COPIAS-MADRID",
       "importe": -29.9,
       "detalle": "Sin facturas en ventana de fecha para 10/04/2026"
+    },
+    {
+      "hoja": "Comestibles",
+      "fecha": "",
+      "concepto": "COMPRA TARJ 5540XXXXXXXX8017 AQUARIUS AUYANTEPUY  0-MADRID",
+      "importe": -24.2,
+      "detalle": "Sin facturas en ventana de fecha para 17/04/2026"
     }
   ],
   "estado_pago": {
-    "PAGADO": 829,
-    "VENCIDA": 47,
-    "PARCIAL": 18,
-    "TARJETA": 242,
-    "EFECTIVO": 65,
-    "SIN_TOTAL": 29,
-    "NO_VERIFICABLE": 106,
-    "PENDIENTE": 13
+    "PAGADO": 874,
+    "VENCIDA": 32,
+    "PARCIAL": 19,
+    "TARJETA": 244,
+    "EFECTIVO": 67,
+    "SIN_TOTAL": 28,
+    "NO_VERIFICABLE": 96,
+    "PENDIENTE": 35
   },
   "pagadas_nuevas": {
-    "Facturas 2026.xlsx": 18,
-    "Gestion Barea 4T26.xlsx": 25
+    "Facturas 2026.xlsx": 21,
+    "Gestion Barea 4T26.xlsx": 21,
+    "Gestion Barea 3T26.xlsx": 1
   },
   "avisos_retencion": [
     "RETENCION sin marca: 1024 DEBORA GARCIA TOLEDANO (43,50 €): el MAESTRO dice retención del 1.0 % y la factura no lleva marca RET",
@@ -416,6 +417,7 @@
     "RETENCION sin marca: 3217 JAIME FERNANDEZ MORENO (664,75 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET",
     "RETENCION sin marca: 3224 DEBORA GARCIA TOLEDANO (87,00 €): el MAESTRO dice retención del 1.0 % y la factura no lleva marca RET",
     "RETENCION sin marca: 3254 JAIME FERNANDEZ MORENO (664,75 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET",
+    "RETENCION sin marca: 4T26-202 MIRALLAS PINDADO ISABEL (1.174,00 €): el MAESTRO dice retención del 15.0 % y la factura no lleva marca RET",
     "RETENCION sin marca: 4185 ORTEGA ALONSO BENJAMIN (510,00 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET",
     "RETENCION sin marca: 4186 FERNANDEZ MORENO JAIME (510,00 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET",
     "RETENCION sin marca: 4195 ORTEGA ALONSO BENJAMIN (510,00 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET",
@@ -423,7 +425,16 @@
     "RETENCION sin marca: 4201 ORTEGA ALONSO BENJAMIN (510,00 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET",
     "RETENCION sin marca: 4202 FERNANDEZ MORENO JAIME (510,00 €): el MAESTRO dice retención del 19.0 % y la factura no lleva marca RET"
   ],
-  "anticipos": [],
+  "anticipos": [
+    {
+      "email_id": "1a2187a1aa6fdd78",
+      "mov": "C 1125",
+      "fecha": "2026-11-29",
+      "importe": 187.75,
+      "proveedor": "ACEITES GARCIA DE LA CRUZ SL",
+      "documento": "PROFORMA VN 26.000.910"
+    }
+  ],
   "anticipos_sin_factura": [
     {
       "email_id": "19dbf2a69b3901ec",
@@ -434,7 +445,12 @@
       "importe": 523.5,
       "fecha_pago": "27/04/2026",
       "mov": "C 428",
-      "dias": 214
+      "dias": 222
     }
-  ]
+  ],
+  "avisos_comunidad": [
+    "Comunidad Rodas 2: sin cargo de CORECOM PROP RODAS 2 en octubre y noviembre de 2026 (último cargo: 10/09/2026)",
+    "ISTA: 2 facturas con más de 75 días sin recibo de la comunidad que las recoja: #3219 20,03 € (17/09/2026, 78 días), #3221 100,46 € (17/09/2026, 78 días)"
+  ],
+  "avisos_pago_parcial": []
 }
